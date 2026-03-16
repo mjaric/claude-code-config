@@ -5,7 +5,7 @@ You are installing or updating Trail of Bits' Claude Code configuration into the
 Fetch each file from GitHub using WebFetch. The base URL is:
 
 ```
-https://raw.githubusercontent.com/trailofbits/claude-code-config/main/
+https://raw.githubusercontent.com/mjaric/claude-code-config/main/
 ```
 
 Files to fetch when needed:
@@ -42,6 +42,6 @@ Files to fetch when needed:
 
    - **Commands**: Write to `~/.claude/commands/review-pr.md` and/or `~/.claude/commands/fix-issue.md`. Create the directory if needed. Safe to overwrite.
 
-5. **Self-install.** After completing the user's selections, also install this setup command itself to `~/.claude/commands/trailofbits/config.md` so the user can run `/trailofbits:config` from any directory in the future without needing the repo cloned.
+5. **Self-install.** After completing the user's selections, also install this setup command itself to `~/.claude/commands/mjaric/config.md` so the user can run `/mjaric:config` from any directory in the future without needing the repo cloned.
 
 6. **Post-install.** Summarize what was installed/updated. If MCP servers were installed, remind the user about the Exa API key. If CLAUDE.md was installed, suggest they review and customize it.
