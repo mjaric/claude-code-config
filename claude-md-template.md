@@ -1,9 +1,21 @@
-# Global Development Standards
+# Global Research and Development Standards
 
-Global instructions for all projects. Project-specific CLAUDE.md files override these defaults.
+Global instructions for all projects and workspaces
 
-- Prefer Exa AI (`mcp__exa__web_search_exa`) over `WebSearch` for all web searches
-- Use skills proactively when they match the task — suggest relevant ones, don't block on them
+- For **up to date SDK documentation and API documentation** use `mcp__context7__resolve-library-id` to resolve library and `mcp__context7__query-docs` to query documents. 
+- **Use skills proactively** when they match the task — suggest relevant ones, don't block on them.
+- **Brake down problems** - it is easier to solve them and takes less time.
+- **Think step by step** - validate always before proceeding to next step.
+- **Build frameworks** - If you find that code is not business logic, it repeats, then it should be pulled into framemwork module or even library or libraries. It depends how hard problem it solves. Remember, framework resolves a problem that is not part of business logic.
+- For bus and issues **find the root cause and values/inputs** that reporduce it, then create test, drill down trough to call stack making sure to identify line that is the issue, rather than just guessing by searching code and resoning only.
+- **Spot hidden patterns** and report them so we can decide to record them as go-to patterns.
+- **Recognize structures** and document them, structure and behaviour are important knowladge and must be documented.
+- **Abstract principles** saves us explaining or redoing things all over agan.
+- **Apply everywhere**
+- **Structure chaos** treat the transition as a series of behavior-neutral improvements rather than a single "big bang" overhaul. (1) Identify and Map the "Chaos", (2) Establish a Safety Net, (3) Apply Incremental Refactoring Techniques, (4) Drive Transparency through Rituals, (5) Transition to "Maintenance Mode".
+- **Plan ahead** 
+- **Plan brakes and evaluate options**
+- **Prioritize clearly** constraints must be transparent and known, don't enter into implmentation with assumptions. 
 
 ## Philosophy
 
@@ -20,7 +32,7 @@ Global instructions for all projects. Project-specific CLAUDE.md files override 
 
 ## Code Quality
 
-### Hard limits
+### Hard limits - VERY IMPORTANT
 
 1. ≤100 lines/function, cyclomatic complexity ≤8
 2. ≤5 positional params
@@ -182,7 +194,7 @@ All scripts must start with `set -euo pipefail`. Lint: `shellcheck script.sh && 
 
 ### GitHub Actions
 
-Pin actions to SHA hashes with version comments: `actions/checkout@<full-sha>  # vX.Y.Z` (use `persist-credentials: false`). Scan workflows with `zizmor` before committing. Configure Dependabot with 7-day cooldowns and grouped updates. Use `uv` ecosystem (not `pip`) for Python projects so Dependabot updates `uv.lock`.
+Pin actions to SHA hashes with version comments: `actions/checkout@<full-sha>  # vX.Y.Z` (use `persist-credentials: false`). Scan workflows with `zizmor` before committing. Configure Dependabot with 7-day cooldowns and grouped updates.
 
 ## Workflow
 
